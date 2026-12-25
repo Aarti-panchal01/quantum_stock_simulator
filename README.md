@@ -1,5 +1,9 @@
 # 📈 Quantum-Inspired Stock Market Simulator (Classic Version)
 
+![A simulated price moving over 100 days](docs/screenshot.png)
+
+**How quantum is it?** Ordinary random numbers. It says nothing about real markets.
+
 This Streamlit app simulates stock market behavior using classic randomness. It’s designed to mimic the volatile, unpredictable nature of stock prices — perfect for learning basic market dynamics and randomness-based simulations.
 
 ---
@@ -24,3 +28,18 @@ Aarti Panchal
 B.Tech AIML, PES University
 April 2025
 
+## Why I built it
+
+I wanted to see how far a random walk can wander.
+
+## What I learned
+
+A random line can look like a pattern. That is worth remembering with real prices.
+
+## With more time
+
+Compare the walk with real price data and show where they differ.
+
+## Status
+
+Finished. One of seven small projects from April 2025, my second semester. All seven are together in [Quantum.projects](https://github.com/Aarti-panchal01/Quantum.projects).
